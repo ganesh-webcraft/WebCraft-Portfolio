@@ -1,0 +1,863 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Gruppo&family=Quicksand:wght@300..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+*::selection {
+  color: black;
+  background-color: #dfdbab;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.main {
+  background-color: black;
+}
+
+.Page-1 {
+  width: 100%;
+  height: 100vh;
+  background-color: #000000;
+}
+.Page-1 .navbar {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2vw;
+}
+.navbar .navpart-1 h3 {
+  font-weight: 500;
+  font-size: 1.4vw;
+  font-family: "Quicksand", sans-serif;
+  cursor: pointer;
+}
+
+.navpart-1 h3:hover {
+  transition: all ease 0.9s;
+  text-decoration: underline;
+}
+.navpart-2{
+  display: flex;
+  align-items: center;
+  gap: 3vw;
+}
+.navpart-2 a {
+  text-decoration: none;
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 1vw;
+  cursor: pointer;
+  text-transform: capitalize;
+  opacity: 0;
+}
+.navpart-2 a:hover {
+  scale: 20px;
+  color: rgb(193, 250, 188);
+}
+.navpart-2 i {
+  font-size: 1.4vw;
+  padding-right: 1.5vw;
+  padding-top: 0.5vw;
+  cursor: pointer;
+}
+
+.text-content {
+  width: 100%;
+  height: 90vh;
+  background-color: #030000;
+  place-items: center;
+  place-content: center;
+}
+.cover {
+  overflow-y: hidden;
+}
+.text-content h1 {
+  font-size: 2rem;
+  font-weight: 100;
+  margin-left: 61rem;
+  margin-top: -15vw;
+  font-family: "Quicksand", sans-serif;
+  color: white;
+}
+.text-content h2 {
+  font-size: 5.6rem;
+  font-weight: 100;
+  text-align: right;
+  line-height: 5.4rem;
+  text-transform: uppercase;
+  font-family: "Arimo", sans-serif;
+  color: #ffffff;
+  margin-left: 17rem;
+  margin-top: 0.7vw;
+  transform: translateY(100%);
+}
+.text-content h3 {
+  width: 39%;
+  margin-top: 0.3rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+  font-weight: 100;
+  text-align: right;
+  margin-left: 53.7%;
+  font-family: "Quicksand", sans-serif;
+  color: #ffffff;
+}
+
+.contact-btn {
+  display: inline-block;
+  padding: 3px 40px;
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-size: 1rem;
+  margin-left: 86.1%;
+  margin-top: 0.6vw;
+  font-weight: 500;
+  border-radius: 50px;
+  border: solid white 0.5px;
+  text-decoration: none;
+  cursor: pointer;
+  background-color: transparent;
+  transition: all ease 0.4s;
+  opacity: 0;
+}
+.contact-btn:hover {
+  background-color: #e7e5e2;
+  color: rgb(12, 12, 12);
+}
+
+
+
+@media (max-width: 600px) {
+
+  .Page-1 {
+    width: 100%;
+    height: 100vh;
+    min-height: 400px;
+    overflow: hidden;
+  }
+
+  .Page-1 .navbar {
+    padding: 6vw 5vw;
+
+  }
+
+  .navbar .navpart-1 h3 {
+    font-size: 6vw;
+  }
+
+  .navpart-2 {
+    gap: 5vw;
+  }
+
+  .navpart-2 a {
+    font-size: 3.5vw;
+    opacity: 1;
+  }
+
+  .navpart-2 i {
+    font-size: 6vw;
+    padding: 0;
+  }
+
+  .text-content {
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0 5vw;
+  }
+
+  .text-content h1 {
+    width: 100%;
+    font-size: 6vw;
+    margin: 0 0 8vw 0;
+    text-align: right;
+    display: none;
+  }
+
+  .cover {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .text-content h2 {
+    width: 100%;
+    font-size: 10vw;
+    line-height: 1.1;
+    text-align: right;
+    margin: 0;
+  }
+
+  .text-content h3 {
+    width: 100%;
+    font-size: 4vw;
+    line-height: 1.5;
+    text-align: right;
+    margin: 5vw 0 0 0;
+  }
+
+  .contact-btn {
+    font-size: 3.5vw;
+    padding: 2vw 8vw;
+    margin: 5vw 0 0 0;
+    opacity: 1;
+    align-self: flex-end;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.Page-2 {
+  width: 100%;
+  height: 100vh;
+  /* background-color: #F63049; */
+  background-image: url("./Images/port-pic2.jpg");
+  background-position: left;
+  background-size: 80%;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+.Page-2 > h6 {
+  font-size: 3.1vw;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 100;
+  color: rgb(247, 234, 221);
+  margin-left: 83vw;
+  padding-top: 7.5vw;
+  opacity: 0;
+}
+.page2-con {
+  width: 95%;
+  height: 50vh;
+  display: flex;
+  position: absolute;
+  top: 45.5%;
+  left: 49%;
+  transform: translate(-50%, -50%);
+}
+.page2-con .left-con {
+  width: 50%;
+  height: 100%;
+  color: antiquewhite;
+  padding-top: 16vw;
+}
+.page2-con .right-con {
+  width: 40%;
+  height: 100%;
+  color: rgb(255, 254, 253);
+  padding-top: 3.3vw;
+  text-align: right;
+  margin-left: 20%;
+  opacity: 1;
+}
+
+.page2-con .left-con h1 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 4vw;
+  font-weight: 100;
+  display: block;
+  opacity:0
+}
+.page2-con .left-con h1:nth-child(1) {
+  margin-top: 4%;
+}
+
+.right-con > p {
+  font-family: "Quicksand", sans-serif;
+  font-size: 1.5vw;
+  font-weight: 100;
+  padding-bottom: 1vw;
+}
+.right-con h4 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 1.5vw;
+  padding-bottom: 1vw;
+  font-weight: 100;
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+
+  .Page-2 {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+
+    background-position: center;
+    background-size: cover;
+
+    padding: 40px 20px 70px;
+  }
+
+  .Page-2 > h6 {
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+
+    text-align: right;
+  }
+
+  .page2-con {
+    position: static;
+
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    transform: none;
+
+    margin-top: 80px;
+  }
+
+  .page2-con .left-con {
+    width: 100%;
+    height: auto;
+
+    padding: 0;
+  }
+
+  .page2-con .left-con h1 {
+    font-size: 11vw;
+    line-height: 0.95;
+
+    margin: 0 !important;
+  }
+
+  .page2-con .right-con {
+    width: 100%;
+    height: auto;
+
+    margin: 70px 0 0;
+    padding: 0;
+
+    text-align: left;
+  }
+
+  .right-con > p {
+    font-size: 18px;
+    line-height: 1.4;
+
+    padding: 0;
+  }
+
+  .right-con h4 {
+    font-size: 15px;
+    line-height: 1.6;
+
+    padding: 0;
+    margin-top: 25px;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+.Page-3 {
+  width: 100%;
+  height: 90vh;
+  background-color: #F5F5F5;
+  position: relative;
+}
+.Page-3 .text-cover {
+  margin-bottom: 0.1vw;
+  padding-bottom: 0.1vw;
+  overflow: hidden;
+}
+.text-cover h1 {
+  text-align: center;
+  transform: translateY(100%);
+  color: rgb(2, 2, 2);
+  font-family: "Quicksand", sans-serif;
+  font-weight: 100;
+  font-size: 2.9vw;
+}
+.container {
+  width: 100%;
+  place-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+@media (max-width:600px){
+  .Page-3{
+    height: 60vh;
+  }
+  .text-cover h1{
+    font-size: 5vw;
+  }
+}
+
+
+
+
+
+
+
+.skillset {
+  width: 100%;
+  padding: 4.5vw 6vw;
+  background: #030303;
+  color: #ffffff;
+  padding-bottom: 8vw;
+}
+
+.skillset-heading {
+  margin-bottom: 20px;
+}
+
+.skillset-heading h2 {
+  font-size: 5vw;
+  font-weight: 100;
+   font-family: "Quicksand", sans-serif;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  padding: 20px;
+  min-height: 5vw;
+  border: 1px solid #171717;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 
+    background-color 0.6s ease,
+    color 0.6s ease,
+    transform 0.6s ease;
+}
+
+.skill-card h3 {
+  font-size: 28px;
+  font-weight: 200;
+  font-family: "Arimo", sans-serif;
+}
+
+.skill-card p {
+  font-size: 15px;
+  max-width: 300px;
+  line-height: 1.5;
+  font-weight: 100;
+  font-family: "Quicksand", sans-serif;
+}
+
+.skill-card:hover {
+  background: #fffcfc;
+  color: #050505;
+  transform: translateY(-6px);
+}
+
+@media (max-width: 700px) {
+
+  .skillset {
+    padding: 70px 5vw;
+  }
+
+  .skillset-heading h2 {
+    font-size: 12vw;
+  }
+
+  .skills-container {
+    grid-template-columns: 2fr;
+  }
+
+  .skill-card {
+    min-height: 150px;
+  }
+
+  .skill-card h3 {
+    font-size: 24px;
+  }
+}
+
+
+
+
+
+
+
+
+.Page5{
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.Page5 .text-content {
+  background-color: #FAFAFA;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  place-items: center;
+  place-content:center ;
+}
+.Page5 .text-content > h1 {
+  font-family: "Gruppo", sans-serif;
+  font-size: 2.5vw;
+  position: absolute;
+  top: 63%;
+  left: -22%;
+  transform: translate(-50%, -50%);
+  color: rgb(7, 7, 7);
+}
+.Page5  .text-content h2 {
+  font-family: fantasy;
+  font-size: 15vw;
+  font-weight: 100;
+  position: absolute;
+  top: 47%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  color: black;
+}
+.Page5  .text-content p {
+  text-align: center;
+  font-family: "Gruppo", sans-serif;
+  font-size: 2vw;
+  font-weight: 200;
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.Page5 .contactbtn{
+  text-align: center;
+  font-family: "Gruppo", sans-serif;
+  font-size: 1vw;
+  font-weight: 200;
+  padding: 0.5vw 2vw;
+  border-radius: 1vw;
+  position: absolute;
+  top: 74%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: none;
+  background-color: #1a1918;
+  border: 1px solid black;
+  color:rgb(245, 240, 240);
+  cursor: pointer;
+  text-decoration: none;
+}
+.Page5 .contactbtn:hover{
+  background-color: transparent;
+  color: rgb(14, 13, 13);
+  transition: all ease 0.3s;
+}
+
+@media (max-width: 600px) {
+
+  .Page5 {
+    display: none !important;
+  }
+
+}
+
+#Page-6 {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  padding: 2vw 6vw;
+  font-family: "Figtree", sans-serif;
+}
+.contact-container {
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8vw;
+}
+.contact-info {
+  width: 48%;
+}
+.contact-small {
+  font-size: 2vw;
+  letter-spacing: 3px;
+  margin-bottom: 2vw;
+  opacity: 1;
+}
+.contact-info h1 {
+  font-family: "Gruppo", sans-serif;
+  font-size: 7vw;
+  line-height: 0.9;
+  font-weight: 400;
+  margin-bottom: 2.5vw;
+}
+.contact-info h1 span {
+  display: block;
+  opacity: 0.5;
+}
+.contact-text {
+  width: 80%;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #aaa;
+  margin-bottom: 4vw;
+}
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.contact-links a {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #fff;
+  border-bottom: 1px solid #333;
+  padding-bottom: 12px;
+  transition: 0.3s ease;
+}
+.contact-links a span:first-child {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.5;
+}
+.contact-links a span:last-child {
+  font-size: 15px;
+  margin-top: 5px;
+}
+.contact-links a:hover {
+  color: #aaa;
+  padding-left: 10px;
+}
+.contact-heading{
+  width: 50%;
+}
+.contact-heading h1{
+  font-size: 8vw;
+ font-family: "Figtree", sans-serif;
+  font-weight: 100;
+  opacity:0.6
+}
+
+
+
+@media (max-width: 600px) {
+
+  #Page-6 {
+    width: 100%;
+    min-height: 40vh;
+    padding: 12vw 6vw;
+  }
+
+  .contact-container {
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 15vw;
+  }
+  .contact-info {
+    width: 100%;
+  }
+  .contact-small {
+    font-size: 4vw;
+    letter-spacing: 2px;
+    margin-bottom: 6vw;
+  }
+  .contact-info h1 {
+    font-size: 15vw;
+    line-height: 0.95;
+    margin-bottom: 7vw;
+  }
+  .contact-info h1 span {
+    display: block;
+  }
+  .contact-text {
+    width: 100%;
+    font-size: 4vw;
+    line-height: 1.6;
+    margin-bottom: 10vw;
+  }
+  .contact-links {
+    gap: 7vw;
+    width: 100%;
+  }
+  .contact-links a {
+    width: 100%;
+    padding-bottom: 4vw;
+  }
+  .contact-links a span:first-child {
+    font-size: 3vw;
+    letter-spacing: 2px;
+  }
+  .contact-links a span:last-child {
+    font-size: 4vw;
+    margin-top: 2vw;
+  }
+  .contact-heading {
+    width: 100%;
+  }
+  .contact-heading h1 {
+    font-size: 13vw;
+    line-height: 1.1;
+    font-weight: 300;
+    opacity: 0.6;
+  }
+
+}
+
+
+
+
+.projects {
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 8%;
+    background: #111;
+    color: white;
+}
+
+.project-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.project-heading span {
+    color: #aaa;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-family: "Quicksand", sans-serif;
+}
+
+.project-heading h2 {
+    font-size: 55px;
+    font-family: "Gruppo", sans-serif;
+    margin: 5px 0;
+  }
+  
+  .project-heading p {
+    color: #aaa;
+    font-size: 16px;
+    font-family: "Quicksand", sans-serif;
+  }
+  
+  .project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .project-card {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.project-image {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+    background: #222;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.08);
+}
+
+.view-project {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    color: black;
+    padding: 12px 20px;
+    font-size: 12px;
+    opacity: 0;
+    transition: 0.4s;
+  }
+  
+  .project-card:hover .view-project {
+    opacity: 1;
+}
+
+.project-info {
+    padding: 25px 0;
+}
+
+.project-info h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+     font-family: "Gruppo", sans-serif;
+    }
+    
+    .project-info p {
+      color: #aaa;
+      margin-bottom: 15px;
+      font-family: "Gruppo", sans-serif;
+    }
+    
+    .project-info span {
+      font-size: 12px;
+    color: #888;
+    letter-spacing: 1px;
+    font-family: "Quicksand", sans-serif;
+}
+
+
+@media (max-width: 768px) {
+    .projects {
+        padding: 70px 5%;
+    }
+
+    .project-heading h2 {
+        font-size: 38px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+        margin-bottom: 15vw;
+    }
+
+    .project-image {
+        height: 250px;
+    }
+}
